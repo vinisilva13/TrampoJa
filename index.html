@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6ef">
+  <meta name="description" content="Trampo Já conecta freelancers e empresas para diárias em eventos, restaurantes e limpeza em Guarulhos. Cadastre seu interesse no piloto.">
+  <title>Trampo Já — Diárias em Guarulhos</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header" id="inicio">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Trampo Já, início">
+        <span class="brand-mark" aria-hidden="true">↗</span>
+        <span>trampo<span class="brand-accent">já</span><span class="brand-period">.</span></span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#vagas">Exemplos de vagas</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="button button-outline header-action" href="#interesse" data-interest="empresa">Sou empresa <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="location"><span class="pin" aria-hidden="true"></span> Piloto em Guarulhos, SP</p>
+        <h1 id="hero-title"><span>Trampo perto.</span><br>Pagamento<br><em>seguro.</em></h1>
+        <p class="hero-description">Diárias em eventos, restaurantes e limpeza. Combine o valor com a empresa e receba pela plataforma depois do serviço.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#interesse" data-interest="freelancer">Quero trabalhar <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline" href="#interesse" data-interest="empresa">Quero contratar <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="/assets/trampo-ja-garcom.jpg" alt="Garçom com avental segurando uma bandeja em um restaurante" width="1000" height="1250" fetchpriority="high">
+        <div class="hero-note">
+          <span class="hero-note-icon" aria-hidden="true">✓</span>
+          <div><strong>Pagamento reservado</strong><span>Na contratação, antes do trampo.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="jobs" id="vagas" aria-labelledby="jobs-title">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="jobs-title">Vagas que você pode<br class="desktop-break"> encontrar por aqui.</h2>
+          <p>Exemplos fictícios de diárias em Guarulhos.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar exemplos de vagas">
+          <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-filter="eventos" aria-pressed="false">Eventos</button>
+          <button type="button" data-filter="restaurantes" aria-pressed="false">Restaurantes</button>
+          <button type="button" data-filter="limpeza" aria-pressed="false">Limpeza</button>
+        </div>
+        <p class="visually-hidden" id="filter-status" role="status"></p>
+        <div class="jobs-grid">
+          <article class="job" data-category="eventos">
+            <p class="job-category">Eventos</p>
+            <h3>Garçom para evento</h3>
+            <p>Vila Galvão · Sábado, 16h–23h</p>
+            <p>3 vagas · Experiência exigida</p>
+            <p class="job-price"><strong>R$ 160</strong> / diária</p>
+          </article>
+          <article class="job" data-category="restaurantes">
+            <p class="job-category">Restaurantes</p>
+            <h3>Auxiliar de cozinha</h3>
+            <p>Centro · Domingo, 10h–17h</p>
+            <p>2 vagas · Experiência desejável</p>
+            <p class="job-price"><strong>R$ 140</strong> / diária</p>
+          </article>
+          <article class="job" data-category="limpeza">
+            <p class="job-category">Limpeza</p>
+            <h3>Diarista para escritório</h3>
+            <p>Macêdo · Sexta, 8h–15h</p>
+            <p>1 vaga · Experiência exigida</p>
+            <p class="job-price"><strong>R$ 150</strong> / diária</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="process" id="como-funciona" aria-labelledby="process-title">
+      <div class="shell">
+        <h2 id="process-title">Do anúncio<br> ao pagamento.</h2>
+        <ol class="steps">
+          <li>
+            <h3>A empresa publica</h3>
+            <p>Informa data, horário, região, valor da diária, número de vagas e se exige experiência.</p>
+          </li>
+          <li>
+            <h3>Vocês fecham o combinado</h3>
+            <p>O freelancer pode propor outro valor. Quando ambos aceitam, a plataforma reserva o valor no saldo da empresa e libera o endereço exato.</p>
+          </li>
+          <li>
+            <h3>Os dois confirmam o serviço</h3>
+            <p>Depois da confirmação de ambos, a plataforma repassa o pagamento ao freelancer com desconto da comissão de 5%.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="shell faq" id="duvidas" aria-labelledby="faq-title">
+      <h2 id="faq-title">Dúvidas<br> frequentes.</h2>
+      <div class="faq-items">
+        <details>
+          <summary>Quem pode anunciar uma vaga?</summary>
+          <p>Apenas empresas poderão publicar vagas. O piloto será exclusivo para trabalhos em Guarulhos.</p>
+        </details>
+        <details>
+          <summary>Posso sugerir outro valor para a diária?</summary>
+          <p>Sim. O freelancer poderá enviar uma contraproposta. A contratação avança quando a empresa e o freelancer aceitam as condições.</p>
+        </details>
+        <details>
+          <summary>Quando vou ver o endereço exato?</summary>
+          <p>O anúncio informa a região. O endereço completo aparece quando os dois lados fecham o combinado.</p>
+        </details>
+        <details>
+          <summary>Quanto vou receber pela diária?</summary>
+          <p>A plataforma desconta 5% do valor combinado. Em uma diária de R$ 150, o freelancer recebe R$ 142,50 após a confirmação do serviço pelos dois lados.</p>
+        </details>
+        <details>
+          <summary>O que acontece se alguém cancelar?</summary>
+          <p>A conta pode ter até dois cancelamentos sem justificativa. Ao ultrapassar esse limite, a conta é bloqueada. Se a empresa cancelar a vaga, o freelancer não é penalizado. Justificativas de saúde são avaliadas.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="shell interest" id="interesse" aria-labelledby="interest-title">
+      <div class="interest-inner">
+        <div>
+          <h2 id="interest-title">Bora pro próximo trampo?</h2>
+          <p>Cadastre seu interesse para receber o aviso de abertura do piloto em Guarulhos.</p>
+        </div>
+        <div class="interest-actions">
+          <button class="button button-dark" type="button" data-interest="freelancer">Sou freelancer <span aria-hidden="true">↗</span></button>
+          <button class="button button-outline" type="button" data-interest="empresa">Sou empresa <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="#inicio" aria-label="Trampo Já, voltar ao início">
+        <span class="brand-mark" aria-hidden="true">↗</span>
+        <span>trampo<span class="brand-accent">já</span><span class="brand-period">.</span></span>
+      </a>
+      <p>Guarulhos, São Paulo</p>
+      <a class="back-link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="signup" aria-labelledby="signup-title" aria-describedby="signup-description">
+    <button type="button" class="close-button" aria-label="Fechar formulário">×</button>
+    <h2 id="signup-title">Cadastre seu interesse</h2>
+    <p id="signup-description">Avisaremos por e-mail quando o piloto abrir em Guarulhos.</p>
+    <form>
+      <input type="hidden" name="perfil">
+      <label for="signup-email">Seu e-mail</label>
+      <input id="signup-email" type="email" name="email" autocomplete="email" maxlength="254" required autofocus>
+      <button class="button button-primary" type="submit">Cadastrar interesse <span aria-hidden="true">↗</span></button>
+    </form>
+    <p class="signup-status" role="status" aria-live="polite"></p>
+    <button class="button button-dark done-button" type="button" hidden>Concluir</button>
+  </dialog>
+</body>
+</html>
